@@ -7,46 +7,96 @@ Este archivo regula el uso del PROGRAMA EJECUTABLE de piDesk
 NO regula el uso del código fuente, que tiene su propio aviso
 de copyright en el repositorio de desarrollo del proyecto.
 
---------------------------------------------------------------------
-1. USO PERMITIDO
---------------------------------------------------------------------
-
-Se concede permiso, gratuito y sin necesidad de registro ni pago,
-a cualquier persona que obtenga una copia legítima del programa,
-para:
-
-  a) Usar el programa con cualquier propósito, personal o comercial.
-  b) Instalarlo en la cantidad de equipos que desee.
-  c) Redistribuir el instalador ORIGINAL, sin modificaciones,
-     completo, acompañado de este mismo archivo de licencia.
-  d) Compartir el instalador por cualquier medio (mail, blog,
-     foro, servicio de archivos, repositorio espejo, etc.).
+piDesk es un PRODUCTO COMERCIAL DE PAGO. No es software libre
+ni gratuito. Su uso requiere la adquisición de una licencia,
+salvo en el período de evaluación indicado en la sección 2.
 
 --------------------------------------------------------------------
-2. RESTRICCIONES
+1. LICENCIA DE USO
+--------------------------------------------------------------------
+
+itek AI concede al titular de una licencia válida y debidamente
+abonada un permiso limitado, no exclusivo, no transferible y
+revocable para:
+
+  a) Usar el programa con fines personales o comerciales, dentro
+     del alcance, la cantidad de equipos y el período adquiridos.
+
+  b) Instalarlo únicamente en la cantidad de equipos autorizada
+     por la licencia adquirida.
+
+  c) Realizar copias de respaldo del instalador para uso propio.
+
+La licencia se otorga por el período y la modalidad contratados
+(suscripción o licencia perpetua, según la compra). El uso del
+programa sin una licencia válida constituye una violación de
+esta licencia y de la legislación de propiedad intelectual
+aplicable.
+
+--------------------------------------------------------------------
+2. PERÍODO DE EVALUACIÓN
+--------------------------------------------------------------------
+
+itek AI puede ofrecer, a su exclusivo criterio, un período de
+evaluación sin costo con funcionalidad y duración limitadas.
+Finalizado ese período, el uso del programa requiere la compra
+de una licencia. No se concede ningún derecho de uso permanente
+ni gratuito por el solo hecho de descargar, instalar o probar
+el programa.
+
+--------------------------------------------------------------------
+3. RESTRICCIONES
 --------------------------------------------------------------------
 
 No está permitido:
 
-  a) Modificar, alterar, descompilar, aplicar ingeniería inversa
+  a) Usar el programa sin una licencia válida, o exceder el
+     número de equipos, usuarios o el período autorizados.
+
+  b) Modificar, alterar, descompilar, aplicar ingeniería inversa
      o crear obras derivadas del programa, salvo en la medida en
      que la ley aplicable lo permita expresamente.
 
-  b) Redistribuir versiones modificadas del programa bajo el
+  c) Redistribuir, vender, alquilar, sublicenciar, prestar o
+     compartir el programa o sus claves de licencia con terceros.
+     Queda prohibida toda forma de redistribución del instalador
+     o del programa, total o parcial, sin autorización previa y
+     por escrito de itek AI.
+
+  d) Publicar, compartir o alojar el instalador o las claves de
+     licencia en sitios de descarga, foros, servicios de archivos,
+     repositorios espejo o cualquier otro medio.
+
+  e) Eludir, desactivar o intentar burlar los mecanismos de
+     licenciamiento, activación o verificación del programa.
+
+  f) Redistribuir versiones modificadas del programa bajo el
      nombre "piDesk", "pidesk" o cualquier variante que pueda
      inducir a confusión con el producto original.
 
-  c) Eliminar, ocultar o modificar los avisos de copyright, el
+  g) Eliminar, ocultar o modificar los avisos de copyright, el
      nombre del producto, o este archivo de licencia.
 
-  d) Utilizar el nombre "piDesk" o el nombre del autor para
-     promocionar productos derivados sin autorización por escrito.
+  h) Utilizar el nombre "piDesk" o el nombre del autor para
+     promocionar productos o servicios sin autorización previa
+     y por escrito.
 
-  e) Extraer componentes del programa para reutilizarlos en otros
+  i) Extraer componentes del programa para reutilizarlos en otros
      productos.
 
 --------------------------------------------------------------------
-3. COMPONENTES DE TERCEROS
+4. PROPIEDAD INTELECTUAL
+--------------------------------------------------------------------
+
+El programa, su código, su diseño, su marca y su documentación
+son propiedad de itek AI y están protegidos por las leyes de
+propiedad intelectual nacionales e internacionales. Esta
+licencia no transfiere ningún derecho de propiedad sobre el
+programa; solo concede el derecho de uso limitado descrito en
+la sección 1.
+
+--------------------------------------------------------------------
+5. COMPONENTES DE TERCEROS
 --------------------------------------------------------------------
 
 El programa incluye componentes de software de terceros
@@ -57,7 +107,7 @@ documento. Los avisos de licencia correspondientes se incluyen
 junto al programa.
 
 --------------------------------------------------------------------
-4. SIN GARANTÍA
+6. SIN GARANTÍA
 --------------------------------------------------------------------
 
 EL PROGRAMA SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN
@@ -77,15 +127,27 @@ los archivos del usuario y puede modificarlos; el respaldo es
 responsabilidad exclusiva del usuario.
 
 --------------------------------------------------------------------
-5. ACEPTACIÓN
+7. TERMINACIÓN
 --------------------------------------------------------------------
 
-El uso, la instalación o la redistribución del programa implican
-la aceptación de los términos de esta licencia. Quien no acepte
+Esta licencia se extingue automáticamente si el titular incumple
+cualquiera de sus términos, o al vencer el período contratado
+sin renovación. A la terminación, el titular debe cesar todo uso
+del programa y eliminar las copias que obren en su poder. La
+terminación no genera derecho a reembolso, salvo que la
+legislación aplicable disponga lo contrario.
+
+--------------------------------------------------------------------
+8. ACEPTACIÓN
+--------------------------------------------------------------------
+
+La instalación, el uso o la activación del programa implican la
+aceptación de los términos de esta licencia. Quien no acepte
 estos términos no debe usar el programa.
 
 --------------------------------------------------------------------
 itek AI
 https://github.com/itek-ar/pidesk-releases
+https://pidesk.itek.com.ar
 2026
 --------------------------------------------------------------------
